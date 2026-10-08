@@ -18,7 +18,7 @@ Integration mellem Ledoc og Keatech.
 
 Samlet API-løsning til interne og tværgående services.
 
-### [vs-automatic-internal-app](https://github.com/VS-Automatic-A-S/vs-automatic-internal-app)
+### [vs-automatic-internal-app](https://github.com/VS-Automatic-A-S/vs-medarbejder-portal)
 
 Intern app til medarbejdere og virksomhedsinterne workflows.
 
